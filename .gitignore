@@ -1,0 +1,17 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.exe.stackdump
+
+# IDE/editor files
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.vcxproj*
+
+# OS generated files
+Thumbs.db
+.DS_Store
